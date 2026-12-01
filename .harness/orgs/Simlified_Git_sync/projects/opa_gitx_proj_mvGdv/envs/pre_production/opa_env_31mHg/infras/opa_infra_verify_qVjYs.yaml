@@ -1,0 +1,13 @@
+infrastructureDefinition:
+  name: opa_infra_verify_qVjYs
+  identifier: opa_infra_verify_qVjYs
+  environmentRef: opa_env_31mHg
+  deploymentType: Kubernetes
+  type: KubernetesDirect
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_mvGdv
+  spec:
+    connectorRef: account.GithubAppAuthenticationAccountConnectorForAutomationTest
+    namespace: default
+    releaseName: release-<+INFRA_KEY_SHORT_ID>
+  allowSimultaneousDeployments: false
