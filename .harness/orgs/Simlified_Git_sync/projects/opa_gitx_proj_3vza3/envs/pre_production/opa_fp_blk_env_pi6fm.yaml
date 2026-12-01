@@ -1,8 +1,0 @@
-environment:
-  name: opa_fp_blk_env_pi6fm
-  identifier: opa_fp_blk_env_pi6fm
-  description: ""
-  tags: {}
-  type: PreProduction
-  orgIdentifier: Simlified_Git_sync
-  projectIdentifier: opa_gitx_proj_3vza3
