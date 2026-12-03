@@ -1,0 +1,13 @@
+infrastructureDefinition:
+  name: opa_infra_verify_CWewP
+  identifier: opa_infra_verify_CWewP
+  environmentRef: opa_env_R5MiT
+  deploymentType: Kubernetes
+  type: KubernetesDirect
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_LgJrI
+  spec:
+    connectorRef: account.GithubAppAuthenticationAccountConnectorForAutomationTest
+    namespace: default
+    releaseName: release-<+INFRA_KEY_SHORT_ID>
+  allowSimultaneousDeployments: false
