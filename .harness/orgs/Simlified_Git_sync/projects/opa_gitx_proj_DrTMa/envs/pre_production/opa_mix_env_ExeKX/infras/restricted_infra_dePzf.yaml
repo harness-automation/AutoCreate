@@ -1,0 +1,13 @@
+infrastructureDefinition:
+  name: restricted_infra_dePzf
+  identifier: restricted_infra_dePzf
+  environmentRef: opa_mix_env_ExeKX
+  deploymentType: Kubernetes
+  type: KubernetesDirect
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_DrTMa
+  spec:
+    connectorRef: account.GithubAppAuthenticationAccountConnectorForAutomationTest
+    namespace: default
+    releaseName: release-<+INFRA_KEY_SHORT_ID>
+  allowSimultaneousDeployments: false
