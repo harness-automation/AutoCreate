@@ -1,0 +1,8 @@
+environment:
+  name: opa_env_xg72L
+  identifier: opa_env_xg72L
+  description: ""
+  tags: {}
+  type: PreProduction
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_FOKOA
