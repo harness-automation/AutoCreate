@@ -1,0 +1,10 @@
+service:
+  name: remote_svc_Xo9IV
+  identifier: remote_svc_Xo9IV
+  orgIdentifier: $orgIdentifier
+  projectIdentifier: $projectIdentifier
+  serviceDefinition:
+    spec:
+      release:
+        name: <+input>
+    type: Kubernetes
