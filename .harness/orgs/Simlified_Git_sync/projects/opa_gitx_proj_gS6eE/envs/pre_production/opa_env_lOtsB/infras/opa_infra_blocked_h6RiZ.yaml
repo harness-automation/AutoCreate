@@ -1,0 +1,13 @@
+infrastructureDefinition:
+  name: opa_infra_blocked_h6RiZ
+  identifier: opa_infra_blocked_h6RiZ
+  environmentRef: opa_env_lOtsB
+  deploymentType: Kubernetes
+  type: KubernetesDirect
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_gS6eE
+  spec:
+    connectorRef: account.GithubAppAuthenticationAccountConnectorForAutomationTest
+    namespace: default
+    releaseName: release-<+INFRA_KEY_SHORT_ID>
+  allowSimultaneousDeployments: false
