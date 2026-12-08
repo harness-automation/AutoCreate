@@ -1,8 +1,0 @@
-environment:
-  name: opa_ovr_deny_env_WogUA
-  identifier: opa_ovr_deny_env_WogUA
-  description: ""
-  tags: {}
-  type: PreProduction
-  orgIdentifier: Simlified_Git_sync
-  projectIdentifier: opa_gitx_proj_ciz4q
