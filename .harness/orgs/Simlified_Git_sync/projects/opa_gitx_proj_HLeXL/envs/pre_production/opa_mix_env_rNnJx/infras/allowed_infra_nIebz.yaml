@@ -1,0 +1,13 @@
+infrastructureDefinition:
+  name: allowed_infra_nIebz
+  identifier: allowed_infra_nIebz
+  environmentRef: opa_mix_env_rNnJx
+  deploymentType: Kubernetes
+  type: KubernetesDirect
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_HLeXL
+  spec:
+    connectorRef: account.GithubAppAuthenticationAccountConnectorForAutomationTest
+    namespace: default
+    releaseName: release-<+INFRA_KEY_SHORT_ID>
+  allowSimultaneousDeployments: false
