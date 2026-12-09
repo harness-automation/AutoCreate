@@ -1,0 +1,13 @@
+infrastructureDefinition:
+  name: opa_infra_blocked_fJgDG
+  identifier: opa_infra_blocked_fJgDG
+  environmentRef: opa_env_IT5cK
+  deploymentType: Kubernetes
+  type: KubernetesDirect
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_HLeXL
+  spec:
+    connectorRef: account.GithubAppAuthenticationAccountConnectorForAutomationTest
+    namespace: default
+    releaseName: release-<+INFRA_KEY_SHORT_ID>
+  allowSimultaneousDeployments: false
