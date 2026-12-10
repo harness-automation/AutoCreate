@@ -1,0 +1,13 @@
+infrastructureDefinition:
+  name: restricted_infra_afjwT
+  identifier: restricted_infra_afjwT
+  environmentRef: opa_mix_env_e4y1I
+  deploymentType: Kubernetes
+  type: KubernetesDirect
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_R8Cdn
+  spec:
+    connectorRef: account.GithubAppAuthenticationAccountConnectorForAutomationTest
+    namespace: default
+    releaseName: release-<+INFRA_KEY_SHORT_ID>
+  allowSimultaneousDeployments: false
