@@ -1,0 +1,13 @@
+infrastructureDefinition:
+  name: opa_infra_allowed_vbiZD
+  identifier: opa_infra_allowed_vbiZD
+  environmentRef: opa_env_11Bm9
+  deploymentType: Kubernetes
+  type: KubernetesDirect
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_LmPSE
+  spec:
+    connectorRef: account.GithubAppAuthenticationAccountConnectorForAutomationTest
+    namespace: default
+    releaseName: release-<+INFRA_KEY_SHORT_ID>
+  allowSimultaneousDeployments: false
