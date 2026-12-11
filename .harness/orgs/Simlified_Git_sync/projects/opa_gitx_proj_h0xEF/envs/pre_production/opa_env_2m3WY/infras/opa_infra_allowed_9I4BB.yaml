@@ -1,0 +1,13 @@
+infrastructureDefinition:
+  name: opa_infra_allowed_9I4BB
+  identifier: opa_infra_allowed_9I4BB
+  environmentRef: opa_env_2m3WY
+  deploymentType: Kubernetes
+  type: KubernetesDirect
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_h0xEF
+  spec:
+    connectorRef: account.GithubAppAuthenticationAccountConnectorForAutomationTest
+    namespace: default
+    releaseName: release-<+INFRA_KEY_SHORT_ID>
+  allowSimultaneousDeployments: false
