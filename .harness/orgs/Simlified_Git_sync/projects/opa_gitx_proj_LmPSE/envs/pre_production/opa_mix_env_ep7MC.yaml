@@ -1,8 +1,0 @@
-environment:
-  name: opa_mix_env_ep7MC
-  identifier: opa_mix_env_ep7MC
-  description: ""
-  tags: {}
-  type: PreProduction
-  orgIdentifier: Simlified_Git_sync
-  projectIdentifier: opa_gitx_proj_LmPSE
