@@ -1,0 +1,13 @@
+infrastructureDefinition:
+  name: allowed_infra_K6yUe
+  identifier: allowed_infra_K6yUe
+  environmentRef: opa_mix_env_SgkzH
+  deploymentType: Kubernetes
+  type: KubernetesDirect
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_h0xEF
+  spec:
+    connectorRef: account.GithubAppAuthenticationAccountConnectorForAutomationTest
+    namespace: default
+    releaseName: release-<+INFRA_KEY_SHORT_ID>
+  allowSimultaneousDeployments: false
