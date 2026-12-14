@@ -1,0 +1,8 @@
+environment:
+  name: opa_env_i6RTL
+  identifier: opa_env_i6RTL
+  description: ""
+  tags: {}
+  type: PreProduction
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_l7Edn
