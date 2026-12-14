@@ -1,0 +1,8 @@
+environment:
+  name: opa_mix_env_NCQ2Q
+  identifier: opa_mix_env_NCQ2Q
+  description: ""
+  tags: {}
+  type: PreProduction
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_UoMQH
