@@ -1,0 +1,8 @@
+environment:
+  name: opa_env_KfxWU
+  identifier: opa_env_KfxWU
+  description: ""
+  tags: {}
+  type: PreProduction
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_n5P1Z
