@@ -1,0 +1,13 @@
+infrastructureDefinition:
+  name: opa_infra_blocked_TfLNn
+  identifier: opa_infra_blocked_TfLNn
+  environmentRef: opa_env_Mg9wM
+  deploymentType: Kubernetes
+  type: KubernetesDirect
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_UoMQH
+  spec:
+    connectorRef: account.GithubAppAuthenticationAccountConnectorForAutomationTest
+    namespace: default
+    releaseName: release-<+INFRA_KEY_SHORT_ID>
+  allowSimultaneousDeployments: false
