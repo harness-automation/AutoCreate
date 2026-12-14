@@ -1,0 +1,13 @@
+infrastructureDefinition:
+  name: opa_infra_blocked_oMMsW
+  identifier: opa_infra_blocked_oMMsW
+  environmentRef: opa_env_mwOzM
+  deploymentType: Kubernetes
+  type: KubernetesDirect
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_l7Edn
+  spec:
+    connectorRef: account.GithubAppAuthenticationAccountConnectorForAutomationTest
+    namespace: default
+    releaseName: release-<+INFRA_KEY_SHORT_ID>
+  allowSimultaneousDeployments: false
