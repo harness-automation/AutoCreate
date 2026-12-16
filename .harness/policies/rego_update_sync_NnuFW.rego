@@ -1,6 +1,6 @@
-package pipeline
+package pipeline_v1
 
 deny contains msg if {
   input.block
-  msg := "sync-v1"
+  msg := "synced-default-v1"
 }
