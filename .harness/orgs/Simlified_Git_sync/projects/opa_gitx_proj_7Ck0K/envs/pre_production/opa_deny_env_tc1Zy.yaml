@@ -1,0 +1,8 @@
+environment:
+  name: opa_deny_env_tc1Zy
+  identifier: opa_deny_env_tc1Zy
+  description: ""
+  tags: {}
+  type: PreProduction
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_7Ck0K
