@@ -1,8 +1,0 @@
-environment:
-  name: opa_env_nTHHM
-  identifier: opa_env_nTHHM
-  description: ""
-  tags: {}
-  type: PreProduction
-  orgIdentifier: Simlified_Git_sync
-  projectIdentifier: opa_gitx_proj_Ftq6x
