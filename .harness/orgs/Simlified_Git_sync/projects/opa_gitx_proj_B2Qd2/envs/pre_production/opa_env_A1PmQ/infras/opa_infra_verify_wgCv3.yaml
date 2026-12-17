@@ -1,0 +1,13 @@
+infrastructureDefinition:
+  name: opa_infra_verify_wgCv3
+  identifier: opa_infra_verify_wgCv3
+  environmentRef: opa_env_A1PmQ
+  deploymentType: Kubernetes
+  type: KubernetesDirect
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_B2Qd2
+  spec:
+    connectorRef: account.GithubAppAuthenticationAccountConnectorForAutomationTest
+    namespace: default
+    releaseName: release-<+INFRA_KEY_SHORT_ID>
+  allowSimultaneousDeployments: false
