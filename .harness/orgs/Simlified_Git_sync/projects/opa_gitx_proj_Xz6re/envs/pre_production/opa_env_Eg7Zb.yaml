@@ -1,0 +1,8 @@
+environment:
+  name: opa_env_Eg7Zb
+  identifier: opa_env_Eg7Zb
+  description: ""
+  tags: {}
+  type: PreProduction
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_Xz6re
