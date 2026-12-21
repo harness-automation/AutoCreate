@@ -1,0 +1,13 @@
+infrastructureDefinition:
+  name: opa_infra_allowed_lYVUM
+  identifier: opa_infra_allowed_lYVUM
+  environmentRef: opa_env_QjFOk
+  deploymentType: Kubernetes
+  type: KubernetesDirect
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_l9RBf
+  spec:
+    connectorRef: account.GithubAppAuthenticationAccountConnectorForAutomationTest
+    namespace: default
+    releaseName: release-<+INFRA_KEY_SHORT_ID>
+  allowSimultaneousDeployments: false
