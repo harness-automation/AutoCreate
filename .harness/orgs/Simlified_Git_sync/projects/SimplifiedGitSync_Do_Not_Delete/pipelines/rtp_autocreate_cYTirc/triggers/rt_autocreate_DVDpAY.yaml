@@ -1,0 +1,19 @@
+trigger:
+  name: rt_autocreate_DVDpAY
+  identifier: rt_autocreate_DVDpAY
+  enabled: false
+  description: ''
+  tags: {
+    }
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: SimplifiedGitSync_Do_Not_Delete
+  pipelineIdentifier: rtp_autocreate_cYTirc
+  source:
+    type: Webhook
+    spec:
+      type: Custom
+      spec:
+        payloadConditions: [
+          ]
+        headerConditions: [
+          ]
