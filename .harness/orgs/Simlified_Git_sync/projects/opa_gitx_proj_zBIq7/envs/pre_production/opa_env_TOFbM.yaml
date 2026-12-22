@@ -1,8 +1,0 @@
-environment:
-  name: opa_env_TOFbM
-  identifier: opa_env_TOFbM
-  description: ""
-  tags: {}
-  type: PreProduction
-  orgIdentifier: Simlified_Git_sync
-  projectIdentifier: opa_gitx_proj_zBIq7
