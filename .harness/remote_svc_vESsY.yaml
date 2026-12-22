@@ -1,0 +1,10 @@
+service:
+  name: remote_svc_vESsY
+  identifier: remote_svc_vESsY
+  orgIdentifier: $orgIdentifier
+  projectIdentifier: $projectIdentifier
+  serviceDefinition:
+    spec:
+      release:
+        name: <+input>
+    type: Kubernetes
