@@ -1,0 +1,8 @@
+environment:
+  name: opa_deny_env_1z9YS
+  identifier: opa_deny_env_1z9YS
+  description: ""
+  tags: {}
+  type: PreProduction
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_TfUL8
