@@ -1,0 +1,19 @@
+trigger:
+  name: rt_autocreate_AIZ9cb
+  identifier: rt_autocreate_AIZ9cb
+  enabled: false
+  description: ''
+  tags: {
+    }
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: SimplifiedGitSync_Do_Not_Delete
+  pipelineIdentifier: rtp_autocreate_4FEfMF
+  source:
+    type: Webhook
+    spec:
+      type: Custom
+      spec:
+        payloadConditions: [
+          ]
+        headerConditions: [
+          ]
