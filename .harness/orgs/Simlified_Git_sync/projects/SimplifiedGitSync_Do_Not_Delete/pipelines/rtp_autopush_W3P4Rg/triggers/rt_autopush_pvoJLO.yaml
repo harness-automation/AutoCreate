@@ -1,0 +1,45 @@
+trigger:
+  name: rt_autopush_pvoJLO
+  identifier: rt_autopush_pvoJLO
+  enabled: false
+  tags: {
+    }
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: SimplifiedGitSync_Do_Not_Delete
+  pipelineIdentifier: rtp_autopush_W3P4Rg
+  source:
+    type: Webhook
+    spec:
+      type: Github
+      spec:
+        type: Push
+        spec:
+          connectorRef: account.github_Account_level_connector_delegate
+          autoAbortPreviousExecutions: false
+          payloadConditions:
+          - key: changedFiles
+            operator: Equals
+            value: .harness/orgs/Simlified_Git_sync/projects/SimplifiedGitSync_Do_Not_Delete/pipelines/rtp_autopush_W3P4Rg/triggers/rt_autopush_pvoJLO.yaml
+          headerConditions: [
+            ]
+          repoName: AutoCreate
+          actions: [
+            ]
+  inputYaml: |
+    pipeline:
+      identifier: rtp_autopush_W3P4Rg
+      stages:
+        - stage:
+            identifier: s1
+            type: Custom
+            spec:
+              execution:
+                steps:
+                  - step:
+                      identifier: ShellScript_1
+                      type: ShellScript
+                      spec:
+                        source:
+                          type: Inline
+                          spec:
+                            script: echo fired by trigger
