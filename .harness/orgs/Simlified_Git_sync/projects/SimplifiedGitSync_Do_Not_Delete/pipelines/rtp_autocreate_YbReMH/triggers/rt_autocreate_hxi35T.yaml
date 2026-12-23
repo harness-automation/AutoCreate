@@ -1,0 +1,19 @@
+trigger:
+  name: rt_autocreate_hxi35T
+  identifier: rt_autocreate_hxi35T
+  enabled: false
+  description: ''
+  tags: {
+    }
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: SimplifiedGitSync_Do_Not_Delete
+  pipelineIdentifier: rtp_autocreate_YbReMH
+  source:
+    type: Webhook
+    spec:
+      type: Custom
+      spec:
+        payloadConditions: [
+          ]
+        headerConditions: [
+          ]
