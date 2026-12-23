@@ -1,8 +1,0 @@
-environment:
-  name: opa_allowed_env_Tmi7h
-  identifier: opa_allowed_env_Tmi7h
-  description: ""
-  tags: {}
-  type: PreProduction
-  orgIdentifier: Simlified_Git_sync
-  projectIdentifier: opa_gitx_proj_n6h25
