@@ -1,0 +1,19 @@
+trigger:
+  name: rt_wrongpath_jII2Al
+  identifier: rt_wrongpath_jII2Al
+  enabled: true
+  description: ''
+  tags: {
+    }
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: SimplifiedGitSync_Do_Not_Delete
+  pipelineIdentifier: rtp_wrongpath_Rot9vu
+  source:
+    type: Webhook
+    spec:
+      type: Custom
+      spec:
+        payloadConditions: [
+          ]
+        headerConditions: [
+          ]
