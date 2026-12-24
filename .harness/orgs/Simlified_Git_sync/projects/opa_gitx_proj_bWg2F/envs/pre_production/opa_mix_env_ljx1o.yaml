@@ -1,0 +1,8 @@
+environment:
+  name: opa_mix_env_ljx1o
+  identifier: opa_mix_env_ljx1o
+  description: ""
+  tags: {}
+  type: PreProduction
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_bWg2F
