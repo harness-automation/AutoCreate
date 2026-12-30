@@ -1,0 +1,10 @@
+service:
+  name: remote_svc_p0iIg
+  identifier: remote_svc_p0iIg
+  orgIdentifier: $orgIdentifier
+  projectIdentifier: $projectIdentifier
+  serviceDefinition:
+    spec:
+      release:
+        name: <+input>
+    type: Kubernetes
