@@ -1,0 +1,13 @@
+infrastructureDefinition:
+  name: opa_infra_verify_uH6KB
+  identifier: opa_infra_verify_uH6KB
+  environmentRef: opa_env_RkZJx
+  deploymentType: Kubernetes
+  type: KubernetesDirect
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_EPluf
+  spec:
+    connectorRef: account.GithubAppAuthenticationAccountConnectorForAutomationTest
+    namespace: default
+    releaseName: release-<+INFRA_KEY_SHORT_ID>
+  allowSimultaneousDeployments: false
