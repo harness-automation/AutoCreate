@@ -1,0 +1,8 @@
+environment:
+  name: opa_env_RkZJx
+  identifier: opa_env_RkZJx
+  description: ""
+  tags: {}
+  type: PreProduction
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_EPluf
