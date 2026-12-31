@@ -1,0 +1,8 @@
+environment:
+  name: opa_env_q54JS
+  identifier: opa_env_q54JS
+  description: ""
+  tags: {}
+  type: PreProduction
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_mzUR6
