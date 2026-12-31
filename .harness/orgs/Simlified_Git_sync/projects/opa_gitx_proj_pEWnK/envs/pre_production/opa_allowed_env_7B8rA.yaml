@@ -1,0 +1,8 @@
+environment:
+  name: opa_allowed_env_7B8rA
+  identifier: opa_allowed_env_7B8rA
+  description: ""
+  tags: {}
+  type: PreProduction
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_pEWnK
