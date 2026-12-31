@@ -1,6 +1,6 @@
 package pipeline
 
-deny[msg] {
+deny contains msg if {
   input.block
-  msg := "default-v0"
+  msg := "sync-v1"
 }
