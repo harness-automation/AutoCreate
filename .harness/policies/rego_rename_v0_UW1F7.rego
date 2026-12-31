@@ -1,6 +1,6 @@
-package pipeline
+package pipeline_renamed
 
 deny[msg] {
   input.block
-  msg := "rename-before"
+  msg := "rename-after"
 }
