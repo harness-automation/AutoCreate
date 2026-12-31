@@ -1,0 +1,13 @@
+infrastructureDefinition:
+  name: restricted_infra_xC3Li
+  identifier: restricted_infra_xC3Li
+  environmentRef: opa_mix_env_dN87K
+  deploymentType: Kubernetes
+  type: KubernetesDirect
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: opa_gitx_proj_VEbxL
+  spec:
+    connectorRef: account.GithubAppAuthenticationAccountConnectorForAutomationTest
+    namespace: default
+    releaseName: release-<+INFRA_KEY_SHORT_ID>
+  allowSimultaneousDeployments: false
