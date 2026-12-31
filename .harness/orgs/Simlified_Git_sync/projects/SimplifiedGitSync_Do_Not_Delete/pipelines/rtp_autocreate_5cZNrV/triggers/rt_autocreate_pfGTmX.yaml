@@ -1,0 +1,19 @@
+trigger:
+  name: rt_autocreate_pfGTmX
+  identifier: rt_autocreate_pfGTmX
+  enabled: false
+  description: ''
+  tags: {
+    }
+  orgIdentifier: Simlified_Git_sync
+  projectIdentifier: SimplifiedGitSync_Do_Not_Delete
+  pipelineIdentifier: rtp_autocreate_5cZNrV
+  source:
+    type: Webhook
+    spec:
+      type: Custom
+      spec:
+        payloadConditions: [
+          ]
+        headerConditions: [
+          ]
